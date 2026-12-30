@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-label="NAND Trading PLC">
+  <rect x="2" y="6" width="68" height="68" rx="14" fill="#1a2b4c"/>
+  <path d="M20 58V22h9l20 25V22h9v36h-9L29 33v25z" fill="#ffffff"/>
+  <path d="M56 22h9L56 38z" fill="#c9a227"/>
+  <text x="84" y="42" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" letter-spacing="3" fill="#1a2b4c">NAND</text>
+  <text x="86" y="62" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="3.2" fill="#5a6b85">TRADING PLC</text>
+  <rect x="84" y="47" width="150" height="2" fill="#c9a227"/>
+</svg>
