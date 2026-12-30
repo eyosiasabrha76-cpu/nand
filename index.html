@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NAND Trading PLC — reliable importer and supplier of plastic resins, industrial chemicals, and fertilizers in Addis Ababa, Ethiopia.">
+    <title>NAND Trading PLC | Plastics, Chemicals &amp; Fertilizers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#1a2b4c',
+                        'navy-light': '#27406d',
+                        gold: '#c9a227'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --navy: #1a2b4c; --gold: #c9a227; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .bg-navy { background-color: var(--navy); }
+        .text-navy { color: var(--navy); }
+        .border-navy { border-color: var(--navy); }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(9, 22, 53, 0.60), rgba(12, 32, 68, 0.50)),
+                        url('nand-images/hero-background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .hero-gradient h1 { text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35); }
+        .gold-rule { width: 64px; height: 3px; background: var(--gold); }
+        .product-img { transition: transform .45s ease; }
+        .product-card:hover .product-img { transform: scale(1.05); }
+        .filter-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+        .scroll-top { opacity: 0; pointer-events: none; transition: opacity .3s ease; }
+        .scroll-top.show { opacity: 1; pointer-events: auto; }
+        section[id] { scroll-margin-top: 76px; }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 bg-white shadow-md transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#home" class="flex items-center" aria-label="NAND Trading PLC Home">
+                <img src="nand-logo.svg" alt="NAND Trading PLC Logo" class="h-10 md:h-14 w-auto">
+            </a>
+
+            <div class="hidden md:flex space-x-2 font-semibold items-center">
+                <a href="#home" class="nav-link px-4 py-2 text-gray-700 rounded-lg hover:bg-gray-100 hover:text-navy transition duration-300">Home</a>
+                <a href="#products" class="nav-link px-4 py-2 text-gray-700 rounded-lg hover:bg-gray-100 hover:text-navy transition duration-300">Core Polymers</a>
+                <a href="#catalog" class="nav-link px-4 py-2 text-gray-700 rounded-lg hover:bg-gray-100 hover:text-navy transition duration-300">Catalog</a>
+                <a href="#about" class="nav-link px-4 py-2 text-gray-700 rounded-lg hover:bg-gray-100 hover:text-navy transition duration-300">About Us</a>
+                <a href="#contact" class="bg-navy text-white px-5 py-2 rounded-lg hover:bg-blue-900 shadow-sm hover:shadow-md transition duration-300">Contact Us</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-navy text-2xl p-2 focus:outline-none" aria-label="Open menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-6 pb-4">
+            <a href="#home" class="mobile-link block py-3 font-semibold text-gray-700 border-b border-gray-100">Home</a>
+            <a href="#products" class="mobile-link block py-3 font-semibold text-gray-700 border-b border-gray-100">Core Polymers</a>
+            <a href="#catalog" class="mobile-link block py-3 font-semibold text-gray-700 border-b border-gray-100">Catalog</a>
+            <a href="#about" class="mobile-link block py-3 font-semibold text-gray-700 border-b border-gray-100">About Us</a>
+            <a href="#contact" class="mobile-link block py-3 font-semibold text-navy">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center text-center text-white px-4 pt-20">
+        <div data-aos="fade-up" class="max-w-4xl mx-auto">
+            <span class="inline-flex items-center gap-2 border border-white/30 bg-white/10 rounded-full px-4 py-1.5 text-xs md:text-sm tracking-widest uppercase mb-6">
+                <i class="fas fa-map-marker-alt text-gold"></i> Addis Ababa, Ethiopia
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-5 uppercase tracking-wider">Nand Trading PLC</h1>
+            <div class="gold-rule mx-auto mb-6"></div>
+            <p class="text-lg md:text-2xl mb-9 max-w-2xl mx-auto font-light leading-relaxed">
+                Premium Importers of High-Quality Plastic Raw Materials, Industrial Chemicals &amp; Fertilizers. Supporting Ethiopia's industrial growth with global standards.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#products" class="bg-white text-navy px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition">View Products</a>
+                <a href="#contact" class="border-2 border-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-navy transition">Get In Touch</a>
+            </div>
+        </div>
+        <a href="#values" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/70 hover:text-white text-2xl animate-bounce" aria-label="Scroll down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Core Values -->
+    <section id="values" class="py-16 bg-gray-100 border-b border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div data-aos="zoom-in">
+                    <i class="fas fa-handshake text-4xl text-navy mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">TRUST</h3>
+                    <p class="text-gray-600">Built on years of reliable partnerships and transparent business ethics.</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-award text-4xl text-navy mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">QUALITY</h3>
+                    <p class="text-gray-600">Supplying only the highest grade of polymer resins, chemicals and fertilizers.</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-chart-line text-4xl text-navy mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">GROWTH</h3>
+                    <p class="text-gray-600">Empowering local industries to scale through consistent supply chains.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Polymers -->
+    <section id="products" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-14" data-aos="fade-up">
+                <div class="gold-rule mx-auto mb-4"></div>
+                <h2 class="text-4xl font-bold text-navy">Our Core Materials</h2>
+                <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Consistently sourced polymer resins for manufacturers across Ethiopia. Click any photo to view full size.</p>
+            </div>
+            <div id="featured-grid" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-7"></div>
+            <div class="text-center mt-12">
+                <a href="#catalog" class="inline-flex items-center gap-2 bg-navy text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-900 transition shadow-md">
+                    Explore Full Catalog <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Product Catalog -->
+    <section id="catalog" class="py-20 bg-gray-50 border-y border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <div class="gold-rule mx-auto mb-4"></div>
+                <h2 class="text-4xl font-bold text-navy">Product Catalog</h2>
+                <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Plastics, industrial chemicals and fertilizers — browse our complete range of imported raw materials.</p>
+            </div>
+
+            <div id="filter-tabs" class="flex flex-wrap justify-center gap-3 mb-7">
+                <button class="filter-btn active border border-gray-300 rounded-full px-6 py-2 font-semibold text-sm transition" data-filter="All">All Products</button>
+                <button class="filter-btn border border-gray-300 rounded-full px-6 py-2 font-semibold text-sm text-gray-700 hover:border-navy transition" data-filter="Plastics">Plastics</button>
+                <button class="filter-btn border border-gray-300 rounded-full px-6 py-2 font-semibold text-sm text-gray-700 hover:border-navy transition" data-filter="Chemicals">Chemicals</button>
+                <button class="filter-btn border border-gray-300 rounded-full px-6 py-2 font-semibold text-sm text-gray-700 hover:border-navy transition" data-filter="Fertilizers">Fertilizers</button>
+            </div>
+
+            <div class="max-w-md mx-auto mb-10 relative">
+                <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                <input id="search-input" type="search" placeholder="Search products..." aria-label="Search products"
+                       class="w-full pl-11 pr-4 py-3 rounded-full border border-gray-300 bg-white focus:outline-none focus:border-navy focus:ring-2 focus:ring-navy/15">
+            </div>
+
+            <div id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+            <p id="no-results" class="hidden text-center text-gray-500 py-10 font-medium">No products matched your search.</p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-navy text-white">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <div class="gold-rule mb-5"></div>
+                <h2 class="text-4xl font-bold mb-6">Pioneering Industrial Supply in Addis Ababa</h2>
+                <div class="text-gray-300 leading-relaxed space-y-5">
+                    <p>At NAND PLC, we are dedicated to supplying high-quality industrial raw materials to businesses across Ethiopia. We understand that reliable raw materials are essential for maintaining efficient production processes, consistent product quality, and long-term business success. For this reason, we focus on providing dependable products and professional service that meet the needs of manufacturers and industrial businesses.</p>
+                    <p>Our product range includes industrial raw materials such as PP (Polypropylene), HDPE (High-Density Polyethylene), LDPE (Low-Density Polyethylene), PET (Polyethylene Terephthalate), COPP, PVC Resin, GPPS, HIPS, ABS, industrial chemicals and fertilizers. These materials are sourced from trusted international suppliers in Saudi Arabia, Dubai, and China, allowing us to provide products with consistent quality and a dependable supply.</p>
+                    <p>At NAND PLC, we value the importance of building strong relationships with both our suppliers and customers. By working with reliable international partners, we strive to ensure that businesses have access to the raw materials they need when they need them. We are committed to maintaining high standards in the products we supply while providing responsive and professional customer service throughout the purchasing process.</p>
+                    <p>Our goal is to support industries by offering quality materials, competitive solutions, and reliable service that help businesses operate efficiently and confidently. We believe that consistency, reliability, and customer satisfaction are the foundation of long-term partnerships, and we continuously work to uphold these values in everything we do.</p>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <div class="grid grid-cols-2 gap-3">
+                    <img src="nand-images/hdpe.jpg" alt="HDPE raw material" class="rounded-lg shadow-xl h-44 sm:h-56 w-full object-cover cursor-pointer" onclick="openLightbox('hdpe')" loading="lazy">
+                    <img src="nand-images/pp.jpg" alt="PP Polypropylene raw material" class="rounded-lg shadow-xl h-44 sm:h-56 w-full object-cover cursor-pointer" onclick="openLightbox('pp')" loading="lazy">
+                    <img src="nand-images/copp.jpg" alt="COPP copolymer raw material" class="rounded-lg shadow-xl h-44 sm:h-56 w-full object-cover cursor-pointer" onclick="openLightbox('copp')" loading="lazy">
+                    <img src="nand-images/pet-resin.jpg" alt="PET Resin raw material" class="rounded-lg shadow-xl h-44 sm:h-56 w-full object-cover cursor-pointer" onclick="openLightbox('pet-resin')" loading="lazy">
+                </div>
+                <p class="text-center text-gray-400 text-sm mt-4 italic">Quality raw materials sourced for Ethiopian industry</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="gold-rule mx-auto mb-4"></div>
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">What Our Clients Say</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="p-8 bg-gray-50 rounded-lg italic shadow-sm border-t-4 border-navy">
+                    <i class="fas fa-quote-left text-navy/30 text-2xl mb-3"></i>
+                    <p>"We've been sourcing raw materials from Nand PLC for several months, and the experience has been excellent. The product quality is consistent, deliveries are on time, and their team is always professional and responsive. They're a company we can rely on."</p>
+                    <p class="mt-4 font-bold not-italic text-navy">— Abebe Tadesse</p>
+                </div>
+                <div class="p-8 bg-gray-50 rounded-lg italic shadow-sm border-t-4 border-navy">
+                    <i class="fas fa-quote-left text-navy/30 text-2xl mb-3"></i>
+                    <p>"Working with Nand PLC has made our procurement process much easier. Their products meet our quality standards, and their customer service is outstanding. I would confidently recommend them to any business looking for a dependable supplier."</p>
+                    <p class="mt-4 font-bold not-italic text-navy">— Sara Bekele</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gray-100 border-t border-gray-200">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <div class="gold-rule mx-auto mb-4"></div>
+                <h2 class="text-4xl font-bold text-navy mb-4">Get In Touch</h2>
+                <p class="text-gray-600">Connect with our team in Addis Ababa for supply inquiries and orders.</p>
+            </div>
+
+            <div class="flex justify-center">
+                <div class="w-full max-w-2xl space-y-6 bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-navy">Contact Details</h3>
+                    <div class="flex items-start">
+                        <i class="fas fa-map-marker-alt text-xl text-navy mr-4 mt-1"></i>
+                        <p>Bole Road, Woreda 03 House No. 1234<br>Addis Ababa, Ethiopia</p>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-phone-alt text-xl text-navy mr-4 mt-1"></i>
+                        <div>
+                            <p class="font-medium"><a href="tel:+251911407884" class="hover:text-navy hover:underline">+251 939 552600</a></p>
+                            <p class="font-medium"><a href="tel:+251913376984" class="hover:text-navy hover:underline">+251 913 376984</a></p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-envelope text-xl text-navy mr-4 mt-1"></i>
+                        <p class="font-medium break-all"><a href="mailto:Natanelabrha69@gmail.com" class="hover:text-navy hover:underline">Natanelabrha69@gmail.com</a></p>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Natanelabrha69@gmail.com&su=Supply%20Inquiry%20-%20Nand%20Trading"
+                           target="_blank" rel="noopener"
+                           class="flex items-center justify-center text-center bg-navy text-white px-6 py-3 rounded-xl shadow-md hover:bg-blue-900 transition-all duration-300 font-semibold group h-12">
+                            <i class="fas fa-envelope mr-3 text-lg transition-transform group-hover:scale-110"></i>
+                            <span>Email Us</span>
+                        </a>
+                        <a href="https://wa.me/251913376984" target="_blank" rel="noopener"
+                           class="flex items-center justify-center text-center bg-green-600 text-white px-6 py-3 rounded-xl shadow-md hover:bg-green-700 transition-all duration-300 font-semibold group h-12">
+                            <i class="fab fa-whatsapp mr-3 text-xl transition-transform group-hover:scale-110"></i>
+                            <span>Our WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 h-72 rounded-xl overflow-hidden border shadow-md">
+                <iframe title="NAND Trading PLC location map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15762.668744062828!2d38.7836371!3d8.9880159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b8504060879e9%3A0xf65796a5c28f090b!2sBole%2C%20Addis%20Ababa!5e0!3m2!1sen!2set!4v1690000000000!5m2!1sen!2set"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-10 border-t border-blue-900">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center mb-5">
+                <img src="nand-logo.svg" alt="NAND Trading PLC" class="h-14 w-auto">
+            </div>
+            <p class="text-gray-300 text-sm max-w-xl mx-auto">Reliable supplier of plastic resins, industrial chemicals and fertilizers in Addis Ababa, Ethiopia.</p>
+            <div class="mt-5 flex justify-center space-x-6 text-xl">
+                <a href="https://www.instagram.com/nandtradingplc?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                   target="_blank" rel="noopener" class="hover:text-blue-300" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/251913376984" target="_blank" rel="noopener" class="hover:text-green-400" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:Natanelabrha69@gmail.com" class="hover:text-blue-300" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="text-gray-400 text-sm mt-6">© 2026 Nand Trading PLC. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 bg-black/85 z-[60] hidden flex items-center justify-center opacity-0 transition-opacity duration-300" onclick="closeLightbox()">
+        <button class="absolute top-5 right-6 text-white text-4xl font-light hover:text-gray-300 focus:outline-none z-10" onclick="closeLightbox()" aria-label="Close">&times;</button>
+        <button id="lb-prev" class="absolute left-3 md:left-8 text-white text-4xl hover:text-gray-300 focus:outline-none z-10 px-3" onclick="event.stopPropagation(); stepLightbox(-1)" aria-label="Previous product">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="lb-next" class="absolute right-3 md:right-8 text-white text-4xl hover:text-gray-300 focus:outline-none z-10 px-3" onclick="event.stopPropagation(); stepLightbox(1)" aria-label="Next product">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="max-w-3xl max-h-[90vh] p-4 flex flex-col items-center" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Product Preview" class="max-w-full max-h-[70vh] object-contain rounded shadow-2xl bg-white">
+            <h3 id="lightbox-title" class="text-white text-2xl font-bold mt-4 tracking-wide"></h3>
+            <p id="lightbox-caption" class="text-gray-300 text-sm md:text-base mt-2 text-center max-w-xl"></p>
+            <span id="lightbox-count" class="text-gray-400 text-xs mt-3"></span>
+        </div>
+    </div>
+
+    <!-- Back to top -->
+    <button id="scroll-top" class="scroll-top fixed bottom-6 right-6 z-40 bg-navy text-white w-11 h-11 rounded-full shadow-lg hover:bg-blue-900 transition" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Animations are optional: the site must remain fully usable if the CDN is unavailable.
+        if (window.AOS) {
+            AOS.init({ duration: 800, once: true });
+        }
+
+        const products = [
+            // Plastics & Polymers
+            { slug: 'pp', name: 'PP (Polypropylene)', category: 'Plastics', image: 'nand-images/pp.jpg', featured: true,
+              desc: 'High-clarity, versatile pellets used for packaging and consumer goods.' },
+            { slug: 'copp', name: 'COPP (Copolymer)', category: 'Plastics', image: 'nand-images/copp.jpg', featured: true,
+              desc: 'Excellent impact resistance and durability for heavy-duty industrial applications.' },
+            { slug: 'hdpe', name: 'HDPE', category: 'Plastics', image: 'nand-images/hdpe.jpg', featured: true,
+              desc: 'High-density material perfect for piping, bottles, and rugged containers.' },
+            { slug: 'ldpe', name: 'LDPE', category: 'Plastics', image: 'nand-images/ldpe.jpg', featured: true,
+              desc: 'Flexible, tough low-density polyethylene for films, liners, and bags.' },
+            { slug: 'pet', name: 'PET (Polyethylene Terephthalate)', category: 'Plastics', image: 'nand-images/pet.jpg', featured: true,
+              desc: 'Grade-A PET for food-safe beverage containers and synthetic fibers.' },
+            { slug: 'ldpe-film', name: 'LDPE Granules', category: 'Plastics', image: 'nand-images/ldpe-film.jpg',
+              desc: 'Low-density polyethylene granules supplied for film and flexible packaging.' },
+            { slug: 'pvc-resin', name: 'PVC Resin', category: 'Plastics', image: 'nand-images/pvc-resin.jpg',
+              desc: 'PVC resin for pipes, profiles, cables, flooring and molded goods.' },
+            { slug: 'masterbatch', name: 'Masterbatch', category: 'Plastics', image: 'nand-images/masterbatch.jpg',
+              desc: 'Color and additive masterbatch for consistent polymer coloring and performance.' },
+            { slug: 'gpps', name: 'GPPS', category: 'Plastics', image: 'nand-images/gpps.jpg',
+              desc: 'General purpose polystyrene for clear packaging, disposable ware and appliances.' },
+            { slug: 'hips', name: 'HIPS', category: 'Plastics', image: 'nand-images/hips.jpg',
+              desc: 'High impact polystyrene for tough housings, trays and packaging.' },
+            { slug: 'abs', name: 'ABS', category: 'Plastics', image: 'nand-images/abs.jpg',
+              desc: 'Durable engineering thermoplastic for automotive, electronics and appliances.' },
+            { slug: 'pet-resin', name: 'PET Resin', category: 'Plastics', image: 'nand-images/pet-resin.jpg',
+              desc: 'Bottle-grade and fiber-grade PET resin for beverage and packaging production.' },
+            { slug: 'pp-raffia', name: 'PP Raffia', category: 'Plastics', image: 'nand-images/pp-raffia.jpg',
+              desc: 'Polypropylene raffia grade for woven sacks, bags, ropes and tapes.' },
+            { slug: 'pp-injection', name: 'PP Injection', category: 'Plastics', image: 'nand-images/pp-injection.jpg',
+              desc: 'Injection-molding polypropylene for household goods and industrial components.' },
+
+            // Industrial Chemicals
+            { slug: 'labsa-96', name: 'LABSA 96%', category: 'Chemicals', image: 'nand-images/labsa-96.jpg',
+              desc: 'Linear alkyl benzene sulphonic acid for detergent and cleaning formulations.' },
+            { slug: 'sles', name: 'SLES', category: 'Chemicals', image: 'nand-images/sles.jpg',
+              desc: 'Sodium lauryl ether sulphate for shampoos, detergents and industrial cleaners.' },
+            { slug: 'caustic-soda', name: 'Caustic Soda', category: 'Chemicals', image: 'nand-images/caustic-soda.jpg',
+              desc: 'Sodium hydroxide for soap making, textiles, water treatment and paper.' },
+            { slug: 'soda-ash-light', name: 'Soda Ash Light', category: 'Chemicals', image: 'nand-images/soda-ash-light.jpg',
+              desc: 'Light soda ash for detergents, glass and chemical processing.' },
+            { slug: 'soda-ash-dense', name: 'Soda Ash Dense', category: 'Chemicals', image: 'nand-images/soda-ash-dense.jpg',
+              desc: 'Dense soda ash for glass manufacturing and heavy industrial use.' },
+            { slug: 'sodium-sulphate', name: 'Sodium Sulphate', category: 'Chemicals', image: 'nand-images/sodium-sulphate.jpg',
+              desc: 'Sodium sulphate for detergents, paper, glass and textile processing.' },
+            { slug: 'stpp', name: 'STPP', category: 'Chemicals', image: 'nand-images/stpp.jpg',
+              desc: 'Sodium tripolyphosphate for detergent builders and water treatment.' },
+            { slug: 'hydrogen-peroxide', name: 'Hydrogen Peroxide', category: 'Chemicals', image: 'nand-images/hydrogen-peroxide.jpg',
+              desc: 'Industrial hydrogen peroxide for bleaching, disinfection and chemical synthesis.' },
+            { slug: 'formic-acid', name: 'Formic Acid', category: 'Chemicals', image: 'nand-images/formic-acid.jpg',
+              desc: 'Formic acid for textiles, leather tanning and feed preservation.' },
+            { slug: 'sulphuric-acid', name: 'Sulphuric Acid', category: 'Chemicals', image: 'nand-images/sulphuric-acid.jpg',
+              desc: 'Industrial sulphuric acid for fertilizers, batteries and chemical processing.' },
+            { slug: 'citric-acid', name: 'Citric Acid', category: 'Chemicals', image: 'nand-images/citric-acid.jpg',
+              desc: 'Food-grade citric acid for beverages, food processing and cleaning products.' },
+
+            // Fertilizers
+            { slug: 'urea-46', name: 'Urea 46%', category: 'Fertilizers', image: 'nand-images/urea-46.jpg',
+              desc: 'High-nitrogen urea fertilizer for crop nutrition and industrial applications.' },
+            { slug: 'npk-fertilizer', name: 'NPK Fertilizer', category: 'Fertilizers', image: 'nand-images/npk-fertilizer.jpg',
+              desc: 'Balanced nitrogen, phosphorus and potassium blend for healthy plant growth.' },
+            { slug: 'dap-fertilizer', name: 'DAP Fertilizer', category: 'Fertilizers', image: 'nand-images/dap-fertilizer.jpg',
+              desc: 'Diammonium phosphate for strong root development and higher yields.' },
+            { slug: 'map-fertilizer', name: 'MAP Fertilizer', category: 'Fertilizers', image: 'nand-images/map-fertilizer.jpg',
+              desc: 'Monoammonium phosphate for efficient phosphorus and nitrogen supply.' },
+            { slug: 'potassium-chloride-mop', name: 'Potassium Chloride (MOP)', category: 'Fertilizers', image: 'nand-images/potassium-chloride-mop.jpg',
+              desc: 'Muriate of potash for potassium-rich crop nutrition.' },
+            { slug: 'ammonium-sulphate', name: 'Ammonium Sulphate', category: 'Fertilizers', image: 'nand-images/ammonium-sulphate.jpg',
+              desc: 'Nitrogen and sulphur fertilizer suited to alkaline soils and sulphur-demanding crops.' },
+            { slug: 'calcium-nitrate', name: 'Calcium Nitrate', category: 'Fertilizers', image: 'nand-images/calcium-nitrate.jpg',
+              desc: 'Water-soluble calcium and nitrogen for fertigation and foliar application.' },
+            { slug: 'zinc-sulphate', name: 'Zinc Sulphate', category: 'Fertilizers', image: 'nand-images/zinc-sulphate.jpg',
+              desc: 'Zinc micronutrient fertilizer to correct soil and plant deficiencies.' },
+            { slug: 'boric-acid', name: 'Boric Acid', category: 'Fertilizers', image: 'nand-images/boric-acid.jpg',
+              desc: 'Boron micronutrient supporting flowering, fruit set and crop quality.' }
+        ];
+
+        const bySlug = Object.fromEntries(products.map(p => [p.slug, p]));
+        let activeFilter = 'All';
+        let currentSearch = '';
+        let visibleSlugs = [];
+
+        function cardMarkup(p, compact = false) {
+            return `
+                <div class="product-card bg-white shadow-md rounded-xl overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col ${compact ? '' : 'border border-gray-100'}" data-aos="fade-up">
+                    <div class="overflow-hidden bg-gray-50 cursor-pointer" onclick="openLightbox('${p.slug}')">
+                        <img src="${p.image}" alt="${p.name}" loading="lazy"
+                             class="product-img ${compact ? 'h-48' : 'h-56'} w-full object-cover">
+                    </div>
+                    <div class="p-5 flex flex-col flex-1">
+                        ${compact ? '' : `<span class="text-xs font-bold uppercase tracking-wider text-gold mb-2">${p.category}</span>`}
+                        <h3 class="${compact ? 'text-lg' : 'text-xl'} font-bold text-navy mb-2">${p.name}</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">${p.desc}</p>
+                        <button type="button" onclick="openLightbox('${p.slug}')"
+                                class="text-navy font-bold text-sm hover:underline self-start">View Details <i class="fas fa-arrow-right ml-1"></i></button>
+                    </div>
+                </div>`;
+        }
+
+        function renderFeatured() {
+            document.getElementById('featured-grid').innerHTML =
+                products.filter(p => p.featured).map(p => cardMarkup(p, true)).join('');
+        }
+
+        function renderCatalog() {
+            const q = currentSearch.trim().toLowerCase();
+            const list = products.filter(p =>
+                (activeFilter === 'All' || p.category === activeFilter) &&
+                (!q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.category.toLowerCase().includes(q))
+            );
+            visibleSlugs = list.map(p => p.slug);
+            document.getElementById('catalog-grid').innerHTML = list.map(p => cardMarkup(p)).join('');
+            document.getElementById('no-results').classList.toggle('hidden', list.length > 0);
+            if (window.AOS) AOS.refresh();
+        }
+
+        document.getElementById('filter-tabs').addEventListener('click', e => {
+            const btn = e.target.closest('.filter-btn');
+            if (!btn) return;
+            activeFilter = btn.dataset.filter;
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderCatalog();
+        });
+
+        document.getElementById('search-input').addEventListener('input', e => {
+            currentSearch = e.target.value;
+            renderCatalog();
+        });
+
+        // Lightbox
+        let lightboxIndex = 0;
+        let lightboxList = [];
+
+        function openLightbox(slug) {
+            const product = bySlug[slug];
+            if (!product) return;
+            lightboxList = visibleSlugs.includes(slug) ? [...visibleSlugs] : products.map(p => p.slug);
+            lightboxIndex = lightboxList.indexOf(slug);
+            if (lightboxIndex < 0) {
+                lightboxList = products.map(p => p.slug);
+                lightboxIndex = lightboxList.indexOf(slug);
+            }
+            showLightboxItem();
+            const lb = document.getElementById('lightbox');
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+            requestAnimationFrame(() => lb.classList.remove('opacity-0'));
+            document.body.style.overflow = 'hidden';
+            document.getElementById('lb-next').focus();
+        }
+
+        function showLightboxItem() {
+            const p = bySlug[lightboxList[lightboxIndex]];
+            document.getElementById('lightbox-img').src = p.image;
+            document.getElementById('lightbox-img').alt = p.name;
+            document.getElementById('lightbox-title').textContent = p.name;
+            document.getElementById('lightbox-caption').textContent = p.desc;
+            document.getElementById('lightbox-count').textContent =
+                `${p.category} • ${lightboxIndex + 1} of ${lightboxList.length}`;
+        }
+
+        function stepLightbox(step) {
+            if (!lightboxList.length) return;
+            lightboxIndex = (lightboxIndex + step + lightboxList.length) % lightboxList.length;
+            showLightboxItem();
+        }
+
+        function closeLightbox() {
+            const lb = document.getElementById('lightbox');
+            if (lb.classList.contains('hidden')) return;
+            lb.classList.add('opacity-0');
+            setTimeout(() => {
+                lb.classList.remove('flex');
+                lb.classList.add('hidden');
+                document.body.style.overflow = '';
+                const firstProductImage = document.querySelector('#featured-grid img');
+                if (firstProductImage) firstProductImage.closest('.product-card')?.querySelector('button')?.focus();
+            }, 250);
+        }
+
+        document.addEventListener('keydown', e => {
+            if (document.getElementById('lightbox').classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') stepLightbox(-1);
+            if (e.key === 'ArrowRight') stepLightbox(1);
+        });
+
+        // Mobile menu
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            const open = mobileMenu.classList.toggle('hidden') === false;
+            menuBtn.setAttribute('aria-expanded', String(open));
+            menuBtn.innerHTML = open ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+        }));
+
+        // Back to top visibility
+        window.addEventListener('scroll', () => {
+            document.getElementById('scroll-top').classList.toggle('show', window.scrollY > 400);
+        });
+
+        renderFeatured();
+        renderCatalog();
+    </script>
+</body>
+</html>
